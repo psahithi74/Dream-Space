@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DreamSpace: My Creative Webpage</title>
+
+  <!-- CSS Styling -->
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      margin: 0;
+      padding: 0;
+      color: #fff;
+      background: url("https://images.unsplash.com/photo-1503264116251-35a269479413?auto=format&fit=crop&w=1600&q=80") no-repeat center center fixed;
+      background-size: cover;
+    }
+
+    header {
+      text-align: center;
+      padding: 60px 20px;
+      background: rgba(0, 0, 0, 0.6);
+    }
+
+    header h1 {
+      font-size: 3rem;
+      color: #f1c40f;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      color: #ecf0f1;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 20px;
+      background: rgba(0, 0, 0, 0.6);
+      border-radius: 12px;
+    }
+
+    h2 {
+      color: #e67e22;
+      border-left: 5px solid #e67e22;
+      padding-left: 10px;
+      margin-top: 20px;
+    }
+
+    p {
+      margin: 15px 0;
+    }
+
+    img {
+      width: 320px;
+      border-radius: 12px;
+      display: block;
+      margin: 20px auto;
+      transition: transform 0.3s ease;
+      box-shadow: 0px 5px 15px rgba(0,0,0,0.5);
+    }
+
+    img:hover {
+      transform: scale(1.05);
+    }
+
+    a {
+      display: inline-block;
+      margin-top: 15px;
+      text-decoration: none;
+      color: white;
+      background-color: #e67e22;
+      padding: 10px 18px;
+      border-radius: 8px;
+      transition: background 0.3s ease;
+    }
+
+    a:hover {
+      background-color: #d35400;
+    }
+
+    button {
+      display: block;
+      margin: 40px auto;
+      padding: 12px 24px;
+      font-size: 16px;
+      border: none;
+      border-radius: 8px;
+      background: #16a085;
+      color: white;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    button:hover {
+      background: #138d75;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: rgba(0, 0, 0, 0.7);
+      margin-top: 40px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header Section -->
+  <header>
+    <h1>🌌 DreamSpace 🌌</h1>
+    <p>A creative space built with HTML, CSS, and JavaScript</p>
+  </header>
+
+  <!-- Main Section -->
+  <main>
+    <h2>About Me</h2>
+    <p>Welcome to <b>DreamSpace</b>!  
+    This webpage is designed to explore creativity with a unique background and interactive design.</p>
+
+    <h2>My Favorite Image</h2>
+   <img src="https://picsum.photos/seed/stars/320/200" alt="Random Picture">
+
+    <p>Click below to explore amazing resources:</p>
+    <a href="https://developer.mozilla.org/" target="_blank">Visit MDN Docs</a>
+
+    <!-- Interactive Button -->
+    <button onclick="sayHello()">Click Me for a Surprise</button>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 DreamSpace | Designed with ✨ imagination ✨</p>
+  </footer>
+
+  <!-- JavaScript -->
+  <script>
+    function sayHello() {
+      alert("🌟 Welcome to DreamSpace! Keep dreaming big and coding 🚀");
+    }
+  </script>
+
+</body>
+</html>
